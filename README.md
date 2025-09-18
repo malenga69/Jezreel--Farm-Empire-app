@@ -1,2 +1,2 @@
 hii
-this app is a business website launched inform of an app
+this app is a business website launched inform of an app.
